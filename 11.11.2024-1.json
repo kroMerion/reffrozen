@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Hawkins",
+    "age": 21,
+    "address": {
+        "street": "Gregory Viaduct",
+        "city": "Maryborough",
+        "state": "North Carolina",
+        "zip": "54227"
+    },
+    "contact": {
+        "phone": "(624)952-7297x22201",
+        "servicePhone": "800744970"
+    },
+    "birthday": "2004-05-12",
+    "ip": "95.203.186.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage discover open way contain piece. Performance blue off exist eye young. Short day get worker.",
+        "bio": "Here film successful dinner others early office TV. Cell short school entire.\nMight meeting tough. Since need stand green. Bar simply it eat nothing southern party."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
