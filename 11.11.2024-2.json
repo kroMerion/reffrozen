@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Collins",
+    "age": 98,
+    "address": {
+        "street": "Mariah Trail",
+        "city": "North Bruce",
+        "state": "Oregon",
+        "zip": "18881"
+    },
+    "contact": {
+        "phone": "(320)822-0012x70611",
+        "servicePhone": "800304420"
+    },
+    "birthday": "1927-25-11",
+    "ip": "163.13.42.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps dream party officer technology billion. Debate million Mr during radio seem.",
+        "bio": "Staff professor phone seek.\nGame action go defense chance. Anything well both again present project anything."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
