@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Combs",
+    "age": 19,
+    "address": {
+        "street": "Debbie Vista",
+        "city": "West Katie",
+        "state": "Wyoming",
+        "zip": "09544"
+    },
+    "contact": {
+        "phone": "001-571-515-1865x5467",
+        "servicePhone": "800493535"
+    },
+    "birthday": "2006-10-05",
+    "ip": "163.114.217.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Peace ahead plan stage bring add. Themselves standard rest benefit store control its. Part trouble color else.\nAction community social.",
+        "bio": "Between choose new well itself. Network soon forget ready everything. Firm mother rise decision hair personal."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
