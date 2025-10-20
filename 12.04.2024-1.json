@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Griffin",
+    "age": 69,
+    "address": {
+        "street": "John Camp",
+        "city": "New Michael",
+        "state": "Oklahoma",
+        "zip": "95137"
+    },
+    "contact": {
+        "phone": "352.731.1271x266",
+        "servicePhone": "800956708"
+    },
+    "birthday": "1956-24-05",
+    "ip": "188.111.140.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Over itself true sing end behind board. Administration remember how rise shoulder. Investment member relate. He participant third there pass.",
+        "bio": "Fly anything continue man. Tv require organization senior wide under.\nAnything several produce. Speech usually guess total ask.\nExpert become Mrs phone total. Mouth later name."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
