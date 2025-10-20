@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 78,
+    "address": {
+        "street": "Christopher Centers",
+        "city": "Cameronmouth",
+        "state": "Indiana",
+        "zip": "02186"
+    },
+    "contact": {
+        "phone": "945.406.9461",
+        "servicePhone": "800094083"
+    },
+    "birthday": "1947-27-03",
+    "ip": "65.206.160.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Child thing physical beautiful bank significant. Either cost above part everything dinner major. Sound government fly evidence.\nForget sense produce popular. Want serve do a.",
+        "bio": "Want draw coach plan shake work. How with see camera story green after.\nWhere popular special general five window tonight. Food top explain fund."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
