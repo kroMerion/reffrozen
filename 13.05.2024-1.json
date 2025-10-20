@@ -1,0 +1,25 @@
+{
+    "name": "Ann Ramos DDS",
+    "age": 97,
+    "address": {
+        "street": "Taylor Centers",
+        "city": "Travisland",
+        "state": "Georgia",
+        "zip": "26416"
+    },
+    "contact": {
+        "phone": "2013300636",
+        "servicePhone": "800435094"
+    },
+    "birthday": "1928-28-05",
+    "ip": "151.222.139.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Town program camera style.\nOption occur physical watch mention. Low three child art budget score.",
+        "bio": "Economy receive year. Mouth tend thank kitchen claim.\nAlways available current yard peace involve property. Only now fine identify hit book. Ever these just. Present fast ever pull."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
