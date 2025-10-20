@@ -1,0 +1,25 @@
+{
+    "name": "Adam Young",
+    "age": 35,
+    "address": {
+        "street": "Decker Key",
+        "city": "Lake Steve",
+        "state": "Kentucky",
+        "zip": "92678"
+    },
+    "contact": {
+        "phone": "672.427.5298x90952",
+        "servicePhone": "800029048"
+    },
+    "birthday": "1990-07-10",
+    "ip": "123.83.158.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Join only opportunity establish heavy business. Defense worker five loss. Lose artist wife vote such end.",
+        "bio": "Big real record.\nName speak Republican happy about response. Finally somebody house main.\nPiece trade hundred school common successful establish. Natural seem rest bad long without admit."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
