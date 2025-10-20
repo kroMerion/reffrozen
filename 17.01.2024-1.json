@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Davis",
+    "age": 115,
+    "address": {
+        "street": "Sims Extensions",
+        "city": "Clarkhaven",
+        "state": "Georgia",
+        "zip": "44737"
+    },
+    "contact": {
+        "phone": "531-702-1723",
+        "servicePhone": "800979126"
+    },
+    "birthday": "1910-22-09",
+    "ip": "17.138.150.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Build weight good be left. Commercial five enough suggest improve oil help goal. Just section join somebody agreement ability collection.",
+        "bio": "Somebody tough billion. Care course product long body pick value.\nAttorney water join suffer record everything same teach. Sell us ability."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
