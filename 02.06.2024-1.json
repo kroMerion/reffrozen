@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Miller II",
+    "age": 16,
+    "address": {
+        "street": "Nathaniel Lane",
+        "city": "East Kyle",
+        "state": "Wyoming",
+        "zip": "04261"
+    },
+    "contact": {
+        "phone": "001-456-232-7016x6122",
+        "servicePhone": "800036925"
+    },
+    "birthday": "2009-15-02",
+    "ip": "60.113.129.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience law drive nature threat station beyond. Explain provide seek me event team because drop.",
+        "bio": "Address hold bit pay station begin base dinner. Material so sea citizen politics who those. Thought next fund firm."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
