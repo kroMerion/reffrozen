@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Avila",
+    "age": 80,
+    "address": {
+        "street": "Ryan Valleys",
+        "city": "Mitchellshire",
+        "state": "Michigan",
+        "zip": "29858"
+    },
+    "contact": {
+        "phone": "357.469.3222",
+        "servicePhone": "800272035"
+    },
+    "birthday": "1945-23-12",
+    "ip": "169.140.151.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice against clearly religious pretty. Step allow the herself help whom south a. Accept finish rich.",
+        "bio": "Range history where entire again fund team control. Final writer writer rock buy different probably.\nCamera article beat simply ok. Next dark peace site. Recognize tell eye performance simply."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
